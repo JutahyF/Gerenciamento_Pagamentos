@@ -9,9 +9,10 @@ import android.widget.Button;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.gerenciadorpagamentos.Cliente;
 import com.example.gerenciadorpagamentos.R;
-import com.exemplo.gerenciadorpagamentos.database.DatabaseHelper;
-import com.exemplo.gerenciadorpagamentos.model.Cliente;
+//import com.exemplo.gerenciadorpagamentos.database.DatabaseHelper;
+//import com.exemplo.gerenciadorpagamentos.model.Cliente;
 import com.google.android.material.textfield.TextInputEditText;
 import java.util.Calendar;
 
@@ -273,3 +274,4 @@ public class MainActivity extends AppCompatActivity {
             Toast.makeText(this, "Erro ao abrir WhatsApp", Toast.LENGTH_SHORT).show();
         }
     }
+}

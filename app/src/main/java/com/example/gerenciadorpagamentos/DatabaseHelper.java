@@ -1,16 +1,17 @@
-package com.exemplo.gerenciadorpagamentos.database;
+package com.example.gerenciadorpagamentos;
 
 import android.content.ContentValues;
 import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
-import com.exemplo.gerenciadorpagamentos.model.Cliente;
+
+import com.example.gerenciadorpagamentos.Cliente;
+//import com.exemplo.gerenciadorpagamentos.model.Cliente;
 import java.util.ArrayList;
 import java.util.List;
 
 public class DatabaseHelper extends SQLiteOpenHelper {
-
     private static final String DATABASE_NAME = "gerenciador_pagamentos.db";
     private static final int DATABASE_VERSION = 1;
 

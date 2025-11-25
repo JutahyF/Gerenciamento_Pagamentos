@@ -11,8 +11,11 @@ import android.widget.TextView;
 import android.widget.Toast;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
-import com.exemplo.gerenciadorpagamentos.database.DatabaseHelper;
-import com.exemplo.gerenciadorpagamentos.model.Cliente;
+
+import com.example.gerenciadorpagamentos.Cliente;
+import com.example.gerenciadorpagamentos.DatabaseHelper;
+//import com.exemplo.gerenciadorpagamentos.database.DatabaseHelper;
+//import com.exemplo.gerenciadorpagamentos.model.Cliente;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
